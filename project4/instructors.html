@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training Institute - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+
+<style>
+    body {
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        margin: 00px;
+        padding:30px;
+        
+   }
+   .instructor-section {
+    text-align: center;
+    padding: 40px;
+
+   }
+   .instructor-section h2 {
+    font-size: 4rem;
+    margin-bottom: 70px;
+    color: rgb(249, 247, 249);
+   }
+   .instructors {
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap; /*prevent wrapping*/
+    gap: 25px;
+    /* overflow-x: auto; */
+
+   }
+   .card{
+    background-color: rgb(172, 172, 13);
+    width: 250px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,5);
+    transition: transform 0.3s ease, box-shadow 0,3s ease;
+   }
+   .card:hover{
+    background-color: #5829ff;
+    transform:translateY(-10px)scale(1.15);
+    box-shadow: 0 12px 24 px rgba(20, 202, 35, 0.15);
+    
+   }
+   .card h3{
+    margin: 15px 0 15px;
+    color: rgb(15, 15, 15);
+   }
+   .card p{
+    color: rgb(17, 15, 16);
+    font-size: 15px;
+
+   }
+   .read-more{
+    margin-top: 10px;
+    background-color: #1f054a;
+    color: white;
+    border :none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.read-more:hover {
+    background-color: #d94343;
+    box-shadow: 0 0 10px rbga(233, 30, 99,0.6); /* makes read more button glow slightly on hover */
+}
+.card{
+    background: linear-gradient(105deg,#a7dcea,#88bcd6);
+    background-color: #d94343;
+    transition: background-color 0.3 ease,transform 0.3,box-shadow 0.3 ease;
+}
+</style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="announcement">
+      <marquee>New Courses Available | 20% Discount on Web Development | Upcoming Workshop: AI Basics</marquee>
+    </div>
+    <div class="navbar">
+      <a href="index.html" class="logo"><img src="image.png" alt="Institute Logo"/></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="instructors.html">Instructors</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+    <section class="instructor-section">
+        <h2>Meet Our Instructors</h2>
+        <div class="instructors">
+            <div class="card">
+                <img src="instructor1.jpg" alt="Instructor1" width="60px" height="75px">
+                <h3>Dr.Rajesh Kumar</h3>
+                <p>Expert in web development with 10+ years of teaching experience.</p>
+                <p>Email: rajesh.kumar@gmail.com</p>
+                <p>Phone: +91 8764675601</p>
+                <button class="read-more" onclick="showDetails('rajesh')">Read More</button>
+            </div>
+    <div class="card">
+         <img src="instructor2.jpg" alt="Instructor2" width="69px" height="75px">
+                <h3> Ms. Priya Achar</h3>
+                <p>Specialist  in Data science and Machine learning.</p>
+                <p>Email: priyaachar@gmail.com</p>
+                <p>Phone: +91 8345678901</p>
+                <button class="read-more" onclick="showDetails('priya')">Read More</button>
+    </div>
+    <div class="card">
+         <img src="instructor3.jpg" alt="Instructor3" width="69px" height="75px">
+                <h3> Mr. Harsha </h3>
+                <p> Expert Cloud Computing & DevOPs.</p>
+                <p>Email: harsha@gmail.com</p>
+                <p>Phone: +91 8345678901</p>
+                <button class="read-more" onclick="showDetails('harsha')">Read More</button>
+    </div>
+    <div class="card">
+         <img src="instructor4.png" alt="Instructor4" width="69px" height="75px">
+                <h3> Ms. Anita </h3>
+                <p>Specialist in Cybersecurity and networks.</p>
+                <p>Email: anita@gmail.com</p>
+                <p>Phone: +91 8345678901</p>
+                <button class="read-more" onclick="showDetails('anita')">Read More</button>
+    </div>
+    </section>
+    <script >
+        function showDetails(name){
+            if(name ==='rajesh'){
+                alert("Dr.Rajesh Kumar is a  Full stack Developer,specializes in Anggular,Node.js andhas worked with 100+ projects.");
+            }
+            else if (name === 'priya'){
+                alert("Priya Achar is a Data Scientist, skilled in Python,AI,Deep Learning with 7+ years of experience.");
+            }
+            else if(name ==='harsha'){
+                alert("Harsha is an AWS-certified trainer with 8+ years of industry experience.");
+            }
+            else if(name === 'anita'){
+                alert("Ms Anita is a cybersecurity ,network security with 6+ years of experience.");
+            }
+        }
+    </script>
+    <!-- Footer -->
+  <footer>
+    <div class="footer-top">
+      <div class="social">
+        <h4>Follow Us</h4>
+        <p>FB | Insta | LinkedIn</p>
+      </div>
+      <div class="quick-links">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a> | 
+        <a href="courses.html">Courses</a> | 
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="contact-info">
+        <h4>Contact</h4>
+        <p>Email: info@institute.com</p>
+        <p>Phone: +91 9876543210</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Training Institute. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
